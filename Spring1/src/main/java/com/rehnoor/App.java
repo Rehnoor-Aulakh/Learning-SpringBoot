@@ -13,7 +13,6 @@ public class App
 
         ApplicationContext context = new ClassPathXmlApplicationContext("spring.xml");
         Alien obj1 = (Alien) context.getBean("alien");
-        obj1.setAge(21);
         System.out.println(obj1.getAge());
         obj1.code();
 

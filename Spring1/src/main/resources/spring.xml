@@ -4,7 +4,12 @@
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
 
     <!-- bean definitions here -->
-    <bean id="alien" class="com.rehnoor.Alien" scope="prototype"></bean>
+    <bean id="alien" class="com.rehnoor.Alien" scope="prototype">
+        <property name="age" value="21"/>
+        <property name="laptop" ref="lap1" />
+    </bean>
+
+    <bean id="lap1" class="com.rehnoor.Laptop"></bean>
 
 </beans>
 
