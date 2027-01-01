@@ -2,7 +2,8 @@ package com.rehnoor;
 
 public class Alien {
     private int age;
-    private Laptop laptop;
+    private Computer com;
+    private int salary;
 
     public int getAge() {
         return age;
@@ -13,16 +14,40 @@ public class Alien {
         this.age = age;
     }
 
-    public Laptop getLaptop() {
-        return laptop;
+    public Alien() {
+        System.out.println("Default constructor called");
     }
 
-    public void setLaptop(Laptop laptop) {
-        this.laptop = laptop;
+    public Alien(int age) {
+        System.out.println("Parameterized constructor called");
+        this.age = age;
+    }
+
+//    public Alien(int age, Laptop laptop, int salary) {
+//        System.out.println("Parameterized constructor with Laptop called");
+//        this.age = age;
+//        this.laptop = laptop;
+//        this.salary = salary;
+//    }
+
+    public int getSalary() {
+        return salary;
+    }
+
+    public void setSalary(int salary) {
+        this.salary = salary;
+    }
+
+    public Computer getCom() {
+        return com;
+    }
+
+    public void setCom(Computer com) {
+        this.com = com;
     }
 
     public void code() {
         System.out.println("Coding");
-        laptop.compile();
+        com.compile();
     }
 }

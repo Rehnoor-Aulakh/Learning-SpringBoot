@@ -4,12 +4,24 @@
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
 
     <!-- bean definitions here -->
-    <bean id="alien" class="com.rehnoor.Alien" scope="prototype">
-        <property name="age" value="21"/>
-        <property name="laptop" ref="lap1" />
+    <bean id="alien" class="com.rehnoor.Alien" scope="prototype" autowire="byName">
+<!--        <constructor-arg ref="lap1" type="com.rehnoor.Laptop"/>-->
+<!--        <constructor-arg value="21" type="int" />-->
+
+<!--            <constructor-arg index="0" value="21" />-->
+<!--            <constructor-arg index="1" ref="lap1" />-->
+<!--            <constructor-arg index="2" value="35000" />-->
+
+
+
+
+                <property name="com" ref="com1" />
+                <property name="age" value="21" />
+                <property name="salary" value="35000" />
     </bean>
 
-    <bean id="lap1" class="com.rehnoor.Laptop"></bean>
+    <bean id="com1" class="com.rehnoor.Laptop"></bean>
+    <bean id="com2" class="com.rehnoor.Desktop" lazy-init="true"></bean>
 
 </beans>
 
